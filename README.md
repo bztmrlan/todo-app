@@ -1,12 +1,10 @@
 # Todo App
 
-App demo video: https://drive.google.com/file/d/12DjdizwQgyQw2_flgZsUYEGDC0JNf9Vr/view?usp=sharing
-
 A modern desktop todo application built with Wails, Go, and React.
 
 ## Features
 
-### Core Features (Required)
+### Core Features
 - ✅ **Task Management**: Create, read, update, and delete tasks
 - ✅ **Task Completion**: Mark tasks as completed with visual feedback
 - ✅ **Data Persistence**: Tasks are saved between app restarts
@@ -14,7 +12,7 @@ A modern desktop todo application built with Wails, Go, and React.
 - ✅ **Task Validation**: Input validation for task creation
 - ✅ **Visual Indicators**: Priority badges, completion status, due dates
 
-### Advanced Features (Bonus)
+### Advanced Features 
 - ✅ **Priority System**: Low, Medium, High priority levels
 - ✅ **Due Dates**: Set and track task deadlines
 - ✅ **Filtering**: Filter by status (all/active/completed), priority, and date
